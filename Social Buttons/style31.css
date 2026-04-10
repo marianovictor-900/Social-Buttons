@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Orbitron', sans-serif;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f2027;
+}
+
+/* CONTAINER */
+.wrapper{
+  display: flex;
+  gap: 15px;
+}
+
+/* BOTÃO */
+.button{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 20px;
+  height: 60px;
+  width: 60px;
+  border-radius: 50px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #fff;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+
+  transition: 0.4s;
+}
+
+/* ÍCONE */
+.button i{
+  min-width: 60px;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* TEXTO */
+.button span{
+  white-space: nowrap;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+/* HOVER EXPANDE */
+.button:hover{
+  width: 180px;
+}
+
+/* TEXTO APARECE */
+.button:hover span{
+  opacity: 1;
+}
+
+/* CORES INDIVIDUAIS + GLOW */
+.button:nth-child(1):hover{
+  background: #4267B2;
+  box-shadow: 0 0 15px #4267B2;
+}
+
+.button:nth-child(2):hover{
+  background: #1DA1F2;
+  box-shadow: 0 0 15px #1DA1F2;
+}
+
+.button:nth-child(3):hover{
+  background: #E1306C;
+  box-shadow: 0 0 15px #E1306C;
+}
+
+.button:nth-child(4):hover{
+  background: #333;
+  box-shadow: 0 0 15px #999;
+}
+
+.button:nth-child(5):hover{
+  background: #ff0000;
+  box-shadow: 0 0 15px #ff0000;
+}
